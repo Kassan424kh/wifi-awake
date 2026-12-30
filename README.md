@@ -22,16 +22,20 @@ sometimes it did not wake up again.
 - It has been tested on one Pixel 8 Pro with Android 17, and only for a short time so far.
 - It needs Android 14 or newer, and a router with an IPv4 address.
 
-## Build and install
+## Install
+
+1. Download the `.apk` file from the [latest release](https://github.com/Kassan424kh/wifi-awake/releases/latest) on your phone.
+2. Open it and allow the installation.
+3. Open the app once. From then on it starts by itself.
+
+## Build it yourself
 
 You need the Android SDK and a JDK, for example the one that comes with Android Studio.
 
 ```bash
-./gradlew assembleDebug
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease
+adb install -r app/build/outputs/apk/release/app-release.apk
 ```
-
-Open the app once after installing it. From then on it starts by itself.
 
 ## Licence
 
