@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wi-Fi Awake</string>
+    <string name="keep_awake">Keep Wi-Fi awake</string>
+    <string name="explanation">Your phone sends a tiny message to your router five times a second, so the Wi-Fi chip does not fall asleep and get stuck.\n\nThis starts by itself after every restart. It also keeps the phone from sleeping deeply while it is on Wi-Fi, so it uses some extra battery.</string>
+    <string name="notification_title">Keeping Wi-Fi awake</string>
+</resources>
