@@ -32,3 +32,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 Open the app once after installing it. From then on it starts by itself.
+
+## Licence
+
+[MIT](LICENSE)
